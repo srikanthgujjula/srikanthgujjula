@@ -1,87 +1,78 @@
-# ⚡ G. SRIKANTH
 
-\<h3 align="center">Aspiring Software Developer | Programming Enthusiast | Technology Explorer\</h3>
+<h1 align="center">⚡ G. SRIKANTH ⚡</h1>
 
-\<p align="center"> 
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+My+GitHub+Universe!;Exploring+the+World+of+Technology+%F0%9F%9A%80;Learning+Programming+Every+Day+%F0%9F%92%BB;Building+My+Future+Through+Code;Dream.+Learn.+Build.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2500\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=750\&height=60\&lines=Welcome+to+My+GitHub+Universe!;Exploring+the+World+of+Technology+%F0%9F%9A%80;Learning+Programming+Every+Day+%F0%9F%92%BB;Building+My+Future+Through+Code;Dream.+Learn.+Build.+Repeat)." alt="Animated Introduction"/>
-\</p>
+<h3 align="center">Aspiring Software Developer | Technology Enthusiast | Future Innovator</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Student-Developer-blueviolet?style=for-the-badge](https://img.shields.io/badge/Student-Developer-blueviolet?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Technology-Enthusiast-00D9FF?style=for-the-badge](https://img.shields.io/badge/Technology-Enthusiast-00D9FF?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Open_to-Learning-success?style=for-the-badge](https://img.shields.io/badge/Open_to-Learning-success?style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=800&height=60&lines=Welcome+To+My+GitHub+Profile!;Code+%7C+Learn+%7C+Innovate;Building+My+Future+With+Technology;Turning+Ideas+Into+Reality;Never+Stop+Learning+%F0%9F%9A%80" />
+</p>
 
----
-
-## 👨‍💻 About Me
-
-Hey there! 👋 I'm **G. Srikanth**, a student and technology enthusiast passionate about programming, software development, and exploring new technologies.
-
-- 🎓 Student passionate about Computer Science and Technology.
-- 💻 Interested in programming and software development.
-- 🌱 Continuously learning new programming concepts and technologies.
-- 🧠 Exploring Data Structures, Algorithms and Problem Solving.
-- 🚀 Interested in building creative and useful projects.
-- 🔍 Always curious to understand how technology works.
-- 🤝 Open to learning, collaboration and connecting with developers.
-
-> "Great developers are not born. They are built through curiosity, consistency and code."
+<p align="center">
+  <img src="https://img.shields.io/badge/STUDENT-00D9FF?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DEVELOPER-8A2BE2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OPEN_TO_LEARNING-00C853?style=for-the-badge"/>
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Skills
+<h2 align="center">👨‍💻 ABOUT ME</h2>
 
-### 💻 Programming & Development
+<p align="center">
+  Hey! I'm <b>G. Srikanth</b> 👋<br>
+  A passionate student interested in programming, software development and emerging technologies.
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,html,css,js](https://skillicons.dev/icons?i=python,java,c,html,css,js)" />
-\</p>
+- 🎓 Student passionate about Computer Science.
+- 💻 Exploring programming and software development.
+- 🌱 Learning new technologies every day.
+- 🧠 Improving problem-solving skills.
+- 🚀 Interested in building real-world projects.
+- 🤝 Open to collaboration and new opportunities.
 
-### ⚙️ Tools & Technologies
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,mysql](https://skillicons.dev/icons?i=git,github,vscode,mysql)" />
-\</p>
-
-*Currently learning and improving my development skills.*
-
----
-
-## 🎯 Goals & Vision
-
-- 🚀 Become a skilled Software Developer.
-- 💻 Improve programming and problem-solving skills.
-- 🧠 Master Data Structures and Algorithms.
-- 🌐 Learn modern web development technologies.
-- 🤖 Explore Artificial Intelligence and emerging technologies.
-- 🛠️ Build real-world projects.
-- 🤝 Collaborate with developers and contribute to open source.
+<h3 align="center">
+  "Dream Big. Work Hard. Code Smart. Stay Consistent."
+</h3>
 
 ---
 
-## 📊 GitHub Analytics
+<h2 align="center">🛠️ TECH STACK</h2>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=srikanthgujjula&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=srikanthgujjula\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=srikanthgujjula&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=srikanthgujjula\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165"/> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=srikanthgujjula&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=srikanthgujjula\&theme=tokyonight\&hide_border=true)" width="80%"/> \</p>
-
----
-
-## 🌐 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/srikanthgujjula](https://github.com/srikanthgujjula)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="mailto\:srikanthgujjula522\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
-
-\<p align="center">   💬 Always excited to learn, build, connect and grow! \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,git,github,vscode,mysql&theme=dark" />
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Dream+Big.+Start+Small.;Learn+Something+New+Every+Day.;Code+With+Passion.;Never+Stop+Growing](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=2500\&pause=1000\&color=8A2BE2\&center=true\&vCenter=true\&width=650\&lines=Dream+Big.+Start+Small.;Learn+Something+New+Every+Day.;Code+With+Passion.;Never+Stop+Growing)." alt="Closing Animation"/>
-\</p>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-\<h3 align="center">⚡ THINK • LEARN • CODE • GROW ⚡\</h3>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=srikanthgujjula&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srikanthgujjula&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my GitHub profile!
-\</p>
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=srikanthgujjula&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+<h2 align="center">🌐 CONNECT WITH ME</h2>
+
+<p align="center">
+  <a href="https://github.com/srikanthgujjula">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="mailto:srikanthgujjula522@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=THINK+%E2%80%A2+LEARN+%E2%80%A2+CODE;CREATE+%E2%80%A2+INNOVATE+%E2%80%A2+GROW;THE+JOURNEY+NEVER+ENDS"/>
+</p>
+
+<h2 align="center">⚡ THANKS FOR VISITING MY PROFILE! ⚡</h2>
+
+<p align="center">
+  ⭐ If you like my work, feel free to follow me!
+</p>
