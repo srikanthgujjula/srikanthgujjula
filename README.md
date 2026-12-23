@@ -2,7 +2,7 @@
 
 \<h3 align="center">Aspiring Software Developer | Programming Enthusiast | Technology Explorer\</h3>
 
-\<p align="center">
+\<p align="center"> 
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&height=60&lines=Welcome+to+My+GitHub+Universe!;Exploring+the+World+of+Technology+%F0%9F%9A%80;Learning+Programming+Every+Day+%F0%9F%92%BB;Building+My+Future+Through+Code;Dream.+Learn.+Build.+Repeat](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2500\&pause=900\&color=00D9FF\&center=true\&vCenter=true\&width=750\&height=60\&lines=Welcome+to+My+GitHub+Universe!;Exploring+the+World+of+Technology+%F0%9F%9A%80;Learning+Programming+Every+Day+%F0%9F%92%BB;Building+My+Future+Through+Code;Dream.+Learn.+Build.+Repeat)." alt="Animated Introduction"/>
 \</p>
 
